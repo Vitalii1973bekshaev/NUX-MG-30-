@@ -1,0 +1,6 @@
+{
+  "name": "MG-30 Web Editor",
+  "description": "Веб-интерфейс для настройки гитарного процессора NUX MG-30, позволяющий управлять патчами, цепочками эффектов и параметрами блоков.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
